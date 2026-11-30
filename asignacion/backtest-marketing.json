@@ -1,0 +1,196 @@
+{
+ "nota": "Solo la precisión de pool de GPT-4o por proyecto (backtest del asistente). Sin títulos ni textos.",
+ "model": "gpt-4o",
+ "rows": [
+  {
+   "project_id": 721,
+   "mode": "full",
+   "assignee_pool_precision": 1.0
+  },
+  {
+   "project_id": 721,
+   "mode": "none",
+   "assignee_pool_precision": 1.0
+  },
+  {
+   "project_id": 683,
+   "mode": "full",
+   "assignee_pool_precision": 1.0
+  },
+  {
+   "project_id": 683,
+   "mode": "none",
+   "assignee_pool_precision": 1.0
+  },
+  {
+   "project_id": 664,
+   "mode": "full",
+   "assignee_pool_precision": 0.83
+  },
+  {
+   "project_id": 664,
+   "mode": "none",
+   "assignee_pool_precision": 0.5
+  },
+  {
+   "project_id": 627,
+   "mode": "full",
+   "assignee_pool_precision": 1.0
+  },
+  {
+   "project_id": 627,
+   "mode": "none",
+   "assignee_pool_precision": 1.0
+  },
+  {
+   "project_id": 625,
+   "mode": "full",
+   "assignee_pool_precision": 1.0
+  },
+  {
+   "project_id": 625,
+   "mode": "none",
+   "assignee_pool_precision": 1.0
+  },
+  {
+   "project_id": 595,
+   "mode": "full",
+   "assignee_pool_precision": 0.6
+  },
+  {
+   "project_id": 595,
+   "mode": "none",
+   "assignee_pool_precision": 1.0
+  },
+  {
+   "project_id": 574,
+   "mode": "full",
+   "assignee_pool_precision": 0.75
+  },
+  {
+   "project_id": 574,
+   "mode": "none",
+   "assignee_pool_precision": 0.8
+  },
+  {
+   "project_id": 572,
+   "mode": "full",
+   "assignee_pool_precision": 1.0
+  },
+  {
+   "project_id": 572,
+   "mode": "none",
+   "assignee_pool_precision": 0.75
+  },
+  {
+   "project_id": 555,
+   "mode": "full",
+   "assignee_pool_precision": 1.0
+  },
+  {
+   "project_id": 555,
+   "mode": "none",
+   "assignee_pool_precision": 0.6
+  },
+  {
+   "project_id": 554,
+   "mode": "full",
+   "assignee_pool_precision": 0.67
+  },
+  {
+   "project_id": 554,
+   "mode": "none",
+   "assignee_pool_precision": 0.6
+  },
+  {
+   "project_id": 534,
+   "mode": "full",
+   "assignee_pool_precision": 0.67
+  },
+  {
+   "project_id": 534,
+   "mode": "none",
+   "assignee_pool_precision": null
+  },
+  {
+   "project_id": 485,
+   "mode": "full",
+   "assignee_pool_precision": 0.25
+  },
+  {
+   "project_id": 485,
+   "mode": "none",
+   "assignee_pool_precision": 1.0
+  },
+  {
+   "project_id": 449,
+   "mode": "full",
+   "assignee_pool_precision": 1.0
+  },
+  {
+   "project_id": 449,
+   "mode": "none",
+   "assignee_pool_precision": 1.0
+  },
+  {
+   "project_id": 442,
+   "mode": "full",
+   "assignee_pool_precision": 1.0
+  },
+  {
+   "project_id": 442,
+   "mode": "none",
+   "assignee_pool_precision": 1.0
+  },
+  {
+   "project_id": 331,
+   "mode": "full",
+   "assignee_pool_precision": 0.75
+  },
+  {
+   "project_id": 331,
+   "mode": "none",
+   "assignee_pool_precision": 1.0
+  },
+  {
+   "project_id": 330,
+   "mode": "full",
+   "assignee_pool_precision": 1.0
+  },
+  {
+   "project_id": 330,
+   "mode": "none",
+   "assignee_pool_precision": 1.0
+  },
+  {
+   "project_id": 329,
+   "mode": "full",
+   "assignee_pool_precision": 1.0
+  },
+  {
+   "project_id": 329,
+   "mode": "none",
+   "assignee_pool_precision": 1.0
+  },
+  {
+   "project_id": 320,
+   "mode": "full",
+   "assignee_pool_precision": 1.0
+  },
+  {
+   "project_id": 320,
+   "mode": "none",
+   "assignee_pool_precision": 0.75
+  },
+  {
+   "project_id": 285,
+   "mode": "full",
+   "assignee_pool_precision": 1.0
+  },
+  {
+   "project_id": 285,
+   "mode": "none",
+   "assignee_pool_precision": 1.0
+  }
+ ]
+}

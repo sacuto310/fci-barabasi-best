@@ -1,0 +1,126 @@
+{
+ "nota": "Solo la precisión de pool de GPT-4o por proyecto (backtest del asistente). Sin títulos ni textos.",
+ "model": "gpt-4o",
+ "rows": [
+  {
+   "project_id": 705,
+   "mode": "full",
+   "assignee_pool_precision": null
+  },
+  {
+   "project_id": 705,
+   "mode": "none",
+   "assignee_pool_precision": null
+  },
+  {
+   "project_id": 536,
+   "mode": "full",
+   "assignee_pool_precision": 0.0
+  },
+  {
+   "project_id": 536,
+   "mode": "none",
+   "assignee_pool_precision": 0.0
+  },
+  {
+   "project_id": 378,
+   "mode": "full",
+   "assignee_pool_precision": 0.0
+  },
+  {
+   "project_id": 378,
+   "mode": "none",
+   "assignee_pool_precision": 0.4
+  },
+  {
+   "project_id": 209,
+   "mode": "full",
+   "assignee_pool_precision": 1.0
+  },
+  {
+   "project_id": 209,
+   "mode": "none",
+   "assignee_pool_precision": 0.33
+  },
+  {
+   "project_id": 198,
+   "mode": "full",
+   "assignee_pool_precision": 0.6
+  },
+  {
+   "project_id": 198,
+   "mode": "none",
+   "assignee_pool_precision": 0.17
+  },
+  {
+   "project_id": 110,
+   "mode": "full",
+   "assignee_pool_precision": 0.5
+  },
+  {
+   "project_id": 110,
+   "mode": "none",
+   "assignee_pool_precision": 0.2
+  },
+  {
+   "project_id": 106,
+   "mode": "full",
+   "assignee_pool_precision": 0.33
+  },
+  {
+   "project_id": 106,
+   "mode": "none",
+   "assignee_pool_precision": 0.33
+  },
+  {
+   "project_id": 56,
+   "mode": "full",
+   "assignee_pool_precision": 0.0
+  },
+  {
+   "project_id": 56,
+   "mode": "none",
+   "assignee_pool_precision": 0.2
+  },
+  {
+   "project_id": 48,
+   "mode": "full",
+   "assignee_pool_precision": 0.33
+  },
+  {
+   "project_id": 48,
+   "mode": "none",
+   "assignee_pool_precision": 0.17
+  },
+  {
+   "project_id": 28,
+   "mode": "full",
+   "assignee_pool_precision": 0.0
+  },
+  {
+   "project_id": 28,
+   "mode": "none",
+   "assignee_pool_precision": 0.2
+  },
+  {
+   "project_id": 19,
+   "mode": "full",
+   "assignee_pool_precision": 1.0
+  },
+  {
+   "project_id": 19,
+   "mode": "none",
+   "assignee_pool_precision": 0.33
+  },
+  {
+   "project_id": 18,
+   "mode": "full",
+   "assignee_pool_precision": 0.83
+  },
+  {
+   "project_id": 18,
+   "mode": "none",
+   "assignee_pool_precision": 0.17
+  }
+ ]
+}

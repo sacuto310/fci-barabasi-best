@@ -1,0 +1,242 @@
+[
+ {
+  "lam_concentracion": 0.0,
+  "metodos": {
+   "voraz": {
+    "acierto": 0.806092910712476,
+    "precision_pool": 0.8418231225296443,
+    "concentracion": 0.7955319078625958,
+    "fitness": -0.3071415992160301,
+    "n": 46
+   },
+   "voraz_secuencial": {
+    "acierto": 0.8214914614371137,
+    "precision_pool": 0.8626564558629777,
+    "concentracion": 0.7894932605196004,
+    "fitness": -0.307738309314441,
+    "n": 46
+   },
+   "de_sin_red": {
+    "acierto": 0.8187740701327659,
+    "precision_pool": 0.8599390645586299,
+    "concentracion": 0.7860210382973783,
+    "fitness": -0.30769219497051054,
+    "n": 46
+   },
+   "de_barabasi_best": {
+    "acierto": 0.8187740701327659,
+    "precision_pool": 0.8599390645586299,
+    "concentracion": 0.7860210382973783,
+    "fitness": -0.30769219497051054,
+    "n": 46
+   },
+   "llm": {
+    "acierto": null,
+    "precision_pool": 0.7421428571428571,
+    "concentracion": null,
+    "fitness": null,
+    "n": 28
+   }
+  }
+ },
+ {
+  "lam_concentracion": 0.03,
+  "metodos": {
+   "voraz": {
+    "acierto": 0.806092910712476,
+    "precision_pool": 0.8418231225296443,
+    "concentracion": 0.7955319078625958,
+    "fitness": -0.2832756419801522,
+    "n": 46
+   },
+   "voraz_secuencial": {
+    "acierto": 0.759031306857394,
+    "precision_pool": 0.7930892778718865,
+    "concentracion": 0.5438245378322354,
+    "fitness": -0.2882818632264763,
+    "n": 46
+   },
+   "de_sin_red": {
+    "acierto": 0.7702398145332928,
+    "precision_pool": 0.8184700263504611,
+    "concentracion": 0.6009168976198709,
+    "fitness": -0.2879608262356109,
+    "n": 46
+   },
+   "de_barabasi_best": {
+    "acierto": 0.7702398145332928,
+    "precision_pool": 0.8184700263504611,
+    "concentracion": 0.6009168976198709,
+    "fitness": -0.2879608262356109,
+    "n": 46
+   },
+   "llm": {
+    "acierto": null,
+    "precision_pool": 0.7421428571428571,
+    "concentracion": null,
+    "fitness": null,
+    "n": 28
+   }
+  }
+ },
+ {
+  "lam_concentracion": 0.06,
+  "metodos": {
+   "voraz": {
+    "acierto": 0.806092910712476,
+    "precision_pool": 0.8418231225296443,
+    "concentracion": 0.7955319078625958,
+    "fitness": -0.25940968474427434,
+    "n": 46
+   },
+   "voraz_secuencial": {
+    "acierto": 0.6775783395348612,
+    "precision_pool": 0.7183810151201456,
+    "concentracion": 0.46295480746331075,
+    "fitness": -0.27168388653756365,
+    "n": 46
+   },
+   "de_sin_red": {
+    "acierto": 0.7222753092318311,
+    "precision_pool": 0.7618098688750863,
+    "concentracion": 0.523241732938542,
+    "fitness": -0.27089835176136,
+    "n": 46
+   },
+   "de_barabasi_best": {
+    "acierto": 0.7222753092318311,
+    "precision_pool": 0.7618098688750863,
+    "concentracion": 0.523241732938542,
+    "fitness": -0.27089835176136,
+    "n": 46
+   },
+   "llm": {
+    "acierto": null,
+    "precision_pool": 0.7421428571428571,
+    "concentracion": null,
+    "fitness": null,
+    "n": 28
+   }
+  }
+ },
+ {
+  "lam_concentracion": 0.1,
+  "metodos": {
+   "voraz": {
+    "acierto": 0.806092910712476,
+    "precision_pool": 0.8418231225296443,
+    "concentracion": 0.7955319078625958,
+    "fitness": -0.2275884084297704,
+    "n": 46
+   },
+   "voraz_secuencial": {
+    "acierto": 0.6276422550879073,
+    "precision_pool": 0.6575753654558002,
+    "concentracion": 0.40691049163873894,
+    "fitness": -0.2527789597531292,
+    "n": 46
+   },
+   "de_sin_red": {
+    "acierto": 0.6482277686082033,
+    "precision_pool": 0.6855884152079803,
+    "concentracion": 0.43392785566953124,
+    "fitness": -0.2537185004666325,
+    "n": 46
+   },
+   "de_barabasi_best": {
+    "acierto": 0.6482277686082033,
+    "precision_pool": 0.6855884152079803,
+    "concentracion": 0.43392785566953124,
+    "fitness": -0.2537185004666325,
+    "n": 46
+   },
+   "llm": {
+    "acierto": null,
+    "precision_pool": 0.7421428571428571,
+    "concentracion": null,
+    "fitness": null,
+    "n": 28
+   }
+  }
+ },
+ {
+  "lam_concentracion": 0.15,
+  "metodos": {
+   "voraz": {
+    "acierto": 0.806092910712476,
+    "precision_pool": 0.8418231225296443,
+    "concentracion": 0.7955319078625958,
+    "fitness": -0.18781181303664074,
+    "n": 46
+   },
+   "voraz_secuencial": {
+    "acierto": 0.5814089593980899,
+    "precision_pool": 0.604820330635548,
+    "concentracion": 0.36080545364814315,
+    "fitness": -0.2324743265289026,
+    "n": 46
+   },
+   "de_sin_red": {
+    "acierto": 0.6082554522771914,
+    "precision_pool": 0.6365581278624757,
+    "concentracion": 0.3815922371793449,
+    "fitness": -0.23401949382370954,
+    "n": 46
+   },
+   "de_barabasi_best": {
+    "acierto": 0.6082554522771914,
+    "precision_pool": 0.6365581278624757,
+    "concentracion": 0.3815922371793449,
+    "fitness": -0.23401949382370954,
+    "n": 46
+   },
+   "llm": {
+    "acierto": null,
+    "precision_pool": 0.7421428571428571,
+    "concentracion": null,
+    "fitness": null,
+    "n": 28
+   }
+  }
+ },
+ {
+  "lam_concentracion": 0.25,
+  "metodos": {
+   "voraz": {
+    "acierto": 0.806092910712476,
+    "precision_pool": 0.8418231225296443,
+    "concentracion": 0.7955319078625958,
+    "fitness": -0.10825862225038117,
+    "n": 46
+   },
+   "voraz_secuencial": {
+    "acierto": 0.5297581343776997,
+    "precision_pool": 0.5495463172093608,
+    "concentracion": 0.32497617548870195,
+    "fitness": -0.19714725429752566,
+    "n": 46
+   },
+   "de_sin_red": {
+    "acierto": 0.5395654466306641,
+    "precision_pool": 0.5678681222159483,
+    "concentracion": 0.33083828181214725,
+    "fitness": -0.19926848315934584,
+    "n": 46
+   },
+   "de_barabasi_best": {
+    "acierto": 0.5395654466306641,
+    "precision_pool": 0.5678681222159483,
+    "concentracion": 0.33083828181214725,
+    "fitness": -0.19926848315934584,
+    "n": 46
+   },
+   "llm": {
+    "acierto": null,
+    "precision_pool": 0.7421428571428571,
+    "concentracion": null,
+    "fitness": null,
+    "n": 28
+   }
+  }
+ }
+]

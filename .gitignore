@@ -1,0 +1,7 @@
+# Datos internos de la empresa: no se publican
+asignacion/dataset_deck.json
+__pycache__/
+*.pyc
+.venv/
+venv/
+reproduccion-paper/resultados/

@@ -1,0 +1,167 @@
+{
+  "todos": {
+    "voraz": {
+      "acierto": 0.806092910712476,
+      "precision_pool": 0.8418231225296443,
+      "concentracion": 0.7955319078625958,
+      "fitness": -0.3071415992160301,
+      "n": 46
+    },
+    "voraz_secuencial": {
+      "acierto": 0.8214914614371137,
+      "precision_pool": 0.8626564558629777,
+      "concentracion": 0.7894932605196004,
+      "fitness": -0.307738309314441,
+      "n": 46
+    },
+    "de_sin_red": {
+      "acierto": 0.8187740701327659,
+      "precision_pool": 0.8599390645586299,
+      "concentracion": 0.7990796131766054,
+      "fitness": -0.30773796323778113,
+      "n": 46
+    },
+    "de_barabasi_best": {
+      "acierto": 0.8187740701327659,
+      "precision_pool": 0.8599390645586299,
+      "concentracion": 0.7860210382973783,
+      "fitness": -0.30769219497051054,
+      "n": 46
+    },
+    "llm": {
+      "acierto": null,
+      "precision_pool": 0.7421428571428571,
+      "concentracion": null,
+      "fitness": null,
+      "n": 28
+    }
+  },
+  "Tech Board": {
+    "voraz": {
+      "acierto": 0.7693903318903319,
+      "precision_pool": 0.7931998556998556,
+      "concentracion": 0.827930618413573,
+      "fitness": -0.2116890814478467,
+      "n": 21
+    },
+    "voraz_secuencial": {
+      "acierto": 0.8031204906204905,
+      "precision_pool": 0.8388347763347762,
+      "concentracion": 0.8147031051860597,
+      "fitness": -0.2129961607110324,
+      "n": 21
+    },
+    "de_sin_red": {
+      "acierto": 0.7971681096681096,
+      "precision_pool": 0.8328823953823953,
+      "concentracion": 0.8357017824347369,
+      "fitness": -0.21299540263834893,
+      "n": 21
+    },
+    "de_barabasi_best": {
+      "acierto": 0.7971681096681096,
+      "precision_pool": 0.8328823953823953,
+      "concentracion": 0.8070972850802397,
+      "fitness": -0.2128951483386133,
+      "n": 21
+    },
+    "llm": {
+      "acierto": null,
+      "precision_pool": 0.47333333333333333,
+      "concentracion": null,
+      "fitness": null,
+      "n": 9
+    }
+  },
+  "Marketing Board": {
+    "voraz": {
+      "acierto": 0.8369230769230769,
+      "precision_pool": 0.8826666666666667,
+      "concentracion": 0.7683169909997748,
+      "fitness": -0.3873217141413041,
+      "n": 25
+    },
+    "voraz_secuencial": {
+      "acierto": 0.8369230769230769,
+      "precision_pool": 0.8826666666666667,
+      "concentracion": 0.7683169909997748,
+      "fitness": -0.3873217141413041,
+      "n": 25
+    },
+    "de_sin_red": {
+      "acierto": 0.8369230769230769,
+      "precision_pool": 0.8826666666666667,
+      "concentracion": 0.7683169909997748,
+      "fitness": -0.3873217141413041,
+      "n": 25
+    },
+    "de_barabasi_best": {
+      "acierto": 0.8369230769230769,
+      "precision_pool": 0.8826666666666667,
+      "concentracion": 0.7683169909997748,
+      "fitness": -0.3873217141413041,
+      "n": 25
+    },
+    "llm": {
+      "acierto": null,
+      "precision_pool": 0.8694736842105263,
+      "concentracion": null,
+      "fitness": null,
+      "n": 19
+    }
+  },
+  "vs_llm_mismos_proyectos": {
+    "voraz": 0.8443046536796537,
+    "voraz_secuencial": 0.8666260822510823,
+    "de_sin_red": 0.8621617965367966,
+    "de_barabasi_best": 0.8621617965367966,
+    "llm": 0.7421428571428571,
+    "n": 28
+  },
+  "calibracion": {
+    "alta": {
+      "tareas": 148,
+      "acierto": 0.918918918918919
+    },
+    "media": {
+      "tareas": 138,
+      "acierto": 0.8623188405797102
+    },
+    "baja": {
+      "tareas": 50,
+      "acierto": 0.74
+    }
+  },
+  "fitness_barabasi_vs": {
+    "voraz_secuencial": {
+      "gana": 1,
+      "empata": 42,
+      "pierde": 3
+    },
+    "de_sin_red": {
+      "gana": 2,
+      "empata": 42,
+      "pierde": 2
+    }
+  },
+  "convergencia_desde_cero_media": {
+    "barabasi_best": {
+      "g1": 0.0968272290264479,
+      "g20": 0.032609597488650416,
+      "g40": 0.020309109854552275,
+      "g80": 0.010002017254203162
+    },
+    "sin_red": {
+      "g1": 0.10516929173711839,
+      "g20": 0.03745555258015439,
+      "g40": 0.020234689547799067,
+      "g80": 0.006157279553749925
+    }
+  },
+  "parametros": {
+    "lam_concentracion": 0.0,
+    "lam_capacidad": 0.05,
+    "lam_equipo": 0.05,
+    "corridas": 10
+  }
+}
